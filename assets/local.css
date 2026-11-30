@@ -945,7 +945,7 @@ a.bus-stop:hover {
 .txt .next-event__label,
 .next-event__label {
   margin: 0 0 0.4em !important;
-  font-size: 3.2rem !important;
+  font-size: 4.2rem !important;
   font-weight: 700 !important;
   line-height: 1.4 !important;
   letter-spacing: 0.06em;
@@ -971,7 +971,7 @@ a.bus-stop:hover {
 @media only screen and (max-width: 800px) {
   .txt .next-event__label,
   .next-event__label {
-    font-size: 2.4rem !important;
+    font-size: 3.2rem !important;
   }
   .txt .next-event__date,
   .next-event__date {
