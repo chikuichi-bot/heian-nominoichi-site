@@ -45,3 +45,7 @@ Cursor に日付を伝えて「更新して → github」でよい。編集箇�
 2026-12-18 7:00 に、HOME の次回を１２月１６日（水）から１月１９日（火）へ移し、過ぎた１２月１６日の行を消す。12月17日にはまだ書き換えない。
 
 開催日の翌日は、和文・英文の両方を直して `git push origin main` までやる。
+
+## 更新の iPhone 通知（運用）
+
+`git push origin main` のあと、`~/.config/heian-notify/notify.sh "<更新内容>"` で iPhone（ntfy）へ知らせる。トピックはリポジトリに置かない。
