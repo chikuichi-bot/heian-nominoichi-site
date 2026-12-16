@@ -42,7 +42,7 @@ Cursor に日付を伝えて「更新して → github」でよい。編集箇�
 
 2026-12-09 23:30 は、1月19日（火）の出店予約受付を開始する回（当初は12月10日 0:00）。Googleフォームの URL が揃ってから `scripts/open_apply_form.py` で切り替える。
 
-2026-12-16 7:00 に、HOME の次回を１２月１６日（水）から１月１９日（火）へ移し、過ぎた１２月１６日の行を消す（launchd `jp.lagado.heian-roll-next`）。
+**ロールは開催日の翌日。** 2026-12-16 7:00 の早送りは誤りだったので、開催当日中は「開催決定／１２月１６日」に戻した。翌日ロールは 2026-12-17 8:00（launchd `jp.lagado.heian-roll-next` → `scripts/roll_next_event_job.sh`）。Mac 側の StartCalendarInterval も 12/17 8:00 に合わせること。
 
 開催日の翌日は、和文・英文の両方を直して `git push origin main` までやる。
 

@@ -1,5 +1,5 @@
 #!/bin/bash
-# 2026-12-16 07:00 JST: HOME の次回を１月１９日へ移し、１２月１６日の行を消す。
+# 2026-12-17 08:00 JST: HOME の次回を１月１９日へ移し、１２月１６日の行を消す（開催翌日）。
 # 二重実行しない。DRY_RUN=1 で書き換え・push・通知をしない。
 set -uo pipefail
 REPO="/Users/awaashima/Projects/heian-nominoichi-site"
