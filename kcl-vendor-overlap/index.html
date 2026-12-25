@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KCL系マルシェ 出店者全参加</title>
+    <meta name="description" content="KCL系マルシェの出店者×イベント表と開催カレンダー" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=calpage11" />
+    <link rel="stylesheet" href="./calendar.css?v=calpage11" />
+  </head>
+  <body class="page-sheet">
+    <header class="sheet-chrome">
+      <div class="sheet-chrome-inner">
+        <div class="sheet-chrome-left">
+          <h1>KCL系マルシェ 出店者全参加</h1>
+        </div>
+        <a class="excel-quiet" href="./overlap.xlsx" download="kcl-vendor-overlap.xlsx">Excel</a>
+      </div>
+      <ul class="org-names" id="org-names" aria-label="イベント団体"></ul>
+    </header>
+
+    <section class="cal-embed" id="event-calendar" aria-labelledby="cal-heading">
+      <h2 id="cal-heading">開催カレンダー</h2>
+      <div class="cal-nav">
+        <button type="button" id="prev-month" aria-label="前の月">前の月</button>
+        <p class="cal-month-title" id="month-title">—</p>
+        <button type="button" id="next-month" aria-label="次の月">次の月</button>
+      </div>
+      <p class="cal-status" id="cal-status" role="status"></p>
+      <div class="cal-grid-wrap">
+        <div class="cal-weekdays" aria-hidden="true">
+          <span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span>
+        </div>
+        <div class="cal-grid" id="cal-grid" role="grid" aria-labelledby="month-title"></div>
+      </div>
+    </section>
+
+    <div class="sheet-controls">
+      <div class="filter-chips compact-chips" role="group" aria-label="主な絞り込み">
+        <label class="chip">
+          <input id="cross-only" type="checkbox" />
+          <span><strong>全参加のみ</strong></span>
+        </label>
+        <label class="chip">
+          <input id="repeat-only" type="checkbox" />
+          <span><strong>2回以上</strong></span>
+        </label>
+      </div>
+      <div class="toolbar sheet-toolbar">
+        <label class="search">
+          <span class="sr-only">出店者を検索</span>
+          <input id="search" type="search" placeholder="屋号で検索" autocomplete="off" />
+        </label>
+        <label class="select">
+          <span>名義</span>
+          <select id="org-filter">
+            <option value="all">すべて</option>
+          </select>
+        </label>
+        <label class="select">
+          <span>会場</span>
+          <select id="venue-filter">
+            <option value="all">すべて</option>
+          </select>
+        </label>
+      </div>
+      <div class="sheet-meta-row">
+        <p class="result-count" id="result-count"></p>
+      </div>
+    </div>
+
+    <div class="sheet-stage">
+      <div class="sheet-frame sheet-frame-full" tabindex="0" aria-label="出店者×イベント表">
+        <table class="sheet" id="sheet">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <section class="count-chart" id="count-chart" aria-labelledby="count-chart-title">
+      <h2 id="count-chart-title">回数の割合</h2>
+      <div class="count-chart-body" id="count-chart-body"></div>
+    </section>
+
+    <script src="./calendar.js?v=calpage11" defer></script>
+    <script src="./sheet.js?v=calpage11" defer></script>
+  </body>
+</html>

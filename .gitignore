@@ -1,2 +1,6 @@
 .DS_Store
 *.log
+.wrangler/
+kcl-vendor-overlap/data/
+kcl-vendor-overlap/*.xlsx
+kcl-vendor-overlap/**/*.xlsx
